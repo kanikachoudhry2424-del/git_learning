@@ -1,0 +1,2 @@
+git is version control software system.
+it is distributed software use to handle project of scale very small to very large scale.

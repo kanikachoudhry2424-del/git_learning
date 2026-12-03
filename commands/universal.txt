@@ -1,0 +1,2 @@
+git_init create a new and empaty git repository in current directory.
+git_clone git clone copy to use clone
