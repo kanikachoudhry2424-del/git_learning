@@ -1,0 +1,5 @@
+git status- show location in the file
+
+git add :- track file and folders
+
+
