@@ -1,0 +1,3 @@
+Data Cleaning is the process of
+ identifying and correcting errors, removing duplicate records, handling missing values, and organizing raw data.
+ It is important because clean data helps us perform accurate analysis and make better business decisions.
